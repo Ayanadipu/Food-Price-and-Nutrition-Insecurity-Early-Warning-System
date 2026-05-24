@@ -152,25 +152,31 @@ predict_food_risk(
 
     rolling_avg_3=55
 )
+```
+
+## Output
+
+```python
+Medium
+```
+
+---
+
 # Results
 
-- Random Forest achieved high classification accuracy and outperformed XGBoost in overall prediction performance.
-- Feature engineering significantly improved the model’s ability to identify food price risk patterns.
-- Historical food prices and lag-based features strongly influenced risk classification.
-- The project successfully classified food price instability into Low, Medium, and High risk categories.
-- The confusion matrix and classification report demonstrated effective model performance across different risk levels.
+- Random Forest achieved high classification accuracy
+- Feature engineering significantly improved predictions
+- Historical food prices strongly influenced risk classification
 
 ---
 
 # Future Improvements
 
-The project can be further enhanced by:
-
-- Implementing Deep Learning models such as LSTM for advanced time-series forecasting
-- Integrating real-time food market APIs for live predictions
-- Developing interactive dashboard visualizations
-- Incorporating weather, economic, and inflation indicators
-- Deploying the system using Flask or Streamlit for real-world accessibility
+- Deep Learning Models
+- Real-time API Integration
+- Live Dashboard Visualization
+- Weather and Economic Data Integration
+- Deployment using Flask or Streamlit
 
 ---
 
@@ -178,9 +184,7 @@ The project can be further enhanced by:
 
 This project successfully developed a Machine Learning based Food Price and Nutrition Insecurity Early Warning System capable of predicting food price risk levels using historical food market trends.
 
-The system demonstrates how Machine Learning can be applied to real-world food security challenges by analyzing market behavior, identifying price instability, and generating early risk predictions.
-
-The project also highlights the importance of feature engineering, model evaluation, and comparative analysis in building reliable predictive systems.
+The project demonstrates the practical application of Machine Learning in solving real-world food security challenges.
 
 ---
 
